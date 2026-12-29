@@ -40,6 +40,11 @@ class AboutScreen extends StatelessWidget {
                     'analytics or network calls. The invoice you are editing is '
                     'saved locally on this device.',
           ),
+          const SizedBox(height: 8),
+          const SelectableText(
+            'Full policy: github.com/bookchaowalit-mobile/'
+            'commerce-invoice-generator-mobile/blob/main/PRIVACY.md',
+          ),
           const SizedBox(height: 16),
           Text('Made by Chaowalit Greepoke · bookchaowalit.com',
               style: textTheme.bodySmall),
